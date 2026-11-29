@@ -762,3 +762,263 @@
 }
 
 /* End of Secret Santa skin */
+
+/* Start of iOS text skin */
+
+#workskin .ios {
+    width: 25em;
+    font-family: "Google Sans",Roboto,RobotoDraft,Helvetica,Arial,sans-serif;
+    margin: auto;
+    overflow: scroll;
+    line-height: 1;
+    background-color: rgb(254, 255, 255);
+}
+
+#workskin .ios div,
+#workskin .ios p {
+  margin: 0em;
+  padding: 0em;
+  display: inline;
+}
+
+#workskin .ios .header {
+    display: flex;
+    justify-content: space-between;
+    margin: 1em;
+}
+
+#workskin .ios .header div {
+    display: inline-block;
+}
+
+#workskin .ios .header .back,
+#workskin .ios .header .facetime {
+    display: block;
+    height: 1.3em;
+    border-style: solid;
+    border-color: rgb(215, 216, 215);
+    background-color: rgb(245, 246, 248);
+    border-radius: 10em;
+    border-width: 0.01em;
+}
+
+#workskin .ios .header .back {
+    padding: 0.8em;
+}
+
+#workskin .ios .header .facetime {
+    padding: 0.8em 0.5em;
+}
+
+#workskin .ios.android .header .facetime {
+    display: none;
+}
+
+#workskin .ios.android .header {
+    width: 54%
+}
+
+#workskin .ios .header .back img,
+#workskin .ios .header .facetime img {
+    height: 1.3em;
+    width: auto;
+}
+
+#workskin .ios .header .contact .contactPic img {
+    display: block;
+    height: 3em;
+    height: 3em;
+    border-radius: 5em;
+    margin: 0em 0.5em;
+}
+
+#workskin .ios .header .contact .contactName {
+    display: block;
+    border-style: solid;
+    border-color: rgb(215, 216, 215);
+    background-color: rgb(245, 246, 248);
+    border-width: 0.01em;
+    padding: 0.5em;
+    border-radius: 2em;
+}
+
+#workskin .ios .header .contact .contactName img {
+    height: 0.9em;
+    width: auto;
+    vertical-align: middle;
+    margin-left: 0.3em;
+}
+
+#workskin .ios .convo {
+    display: block;
+    height: 30em;
+    overflow: scroll;
+    padding-bottom: 1em;
+}
+
+#workskin .ios .convo::-webkit-scrollbar {
+    display: none;
+}
+
+#workskin .ios .convo .timestamp {
+    display: block;
+    color: rgb(138, 138, 142);
+    text-align: center;
+    margin: 1em;
+    font-size: 0.7em;
+}
+
+#workskin .ios .convo .timestamp .day {
+    font-weight: bold;
+}
+
+#workskin .ios .convo .message {
+    max-width: 60%;
+    width: fit-content;
+    padding: 1em;
+    display: block;	
+    position: relative;
+	border-radius: 1em;
+    margin: 0.5em 0em;
+}
+
+#workskin .ios .convo .message.sent {
+    color: rgb(254, 255, 254);
+    margin-left: auto;
+}
+
+#workskin .ios .convo .message.received {
+    color: rgb(0, 0, 0);
+}
+
+#workskin .ios .convo .message:after {
+	content: '';
+	position: absolute;
+	bottom: 0;
+	width: 0;
+	height: 0;
+	border: 0.438em solid transparent;
+	border-bottom: 0;
+	margin-left: -0.219em;
+	margin-bottom: -0.437em;
+}
+
+#workskin .ios .convo .message.sent:after {
+	right: 1em;
+	border-right: 0;
+}
+
+#workskin .ios .convo .message.received:after {
+	left: 1em;
+	border-left: 0;
+}
+
+#workskin .ios.iphone .convo .message.sent {
+	background: rgb(5, 139, 255);
+}
+
+#workskin .ios.iphone .convo .message.sent:after {
+	border-top-color: rgb(5, 139, 255);
+}
+
+#workskin .ios.android .convo .message.sent {
+	background: rgb(52, 199, 89);
+}
+
+#workskin .ios.android .convo .message.sent:after {
+	border-top-color: rgb(52, 199, 89);
+}
+
+#workskin .ios .convo .message.received {
+	background: rgb(233, 233, 234);
+}
+
+#workskin .ios .convo .message.received:after {
+	border-top-color: rgb(233, 233, 234);
+}
+
+#workskin .ios .convo .status {
+    display: flex;
+    color: rgb(138, 138, 142);
+    margin: 1em;
+    font-size: 0.7em;
+    margin-top: -0.1em;
+    padding-right: 1.2em;
+    justify-content: right;
+}
+
+#workskin .ios .footer {
+    display: flex;
+}
+
+#workskin .ios .footer div {
+    display: inline-block;
+    border-style: solid;
+    border-color: rgb(215, 216, 215);
+    background-color: rgb(245, 246, 248);
+    border-width: 0.01em;
+    padding: 0.5em;
+    border-radius: 2em;
+}
+
+#workskin .ios .footer .plus {
+    height: fit-content;
+    border-radius: 2em;
+    margin-right: 1em;
+}
+
+#workskin .ios .footer img {
+    height: 0.9em;
+    width: auto;
+}
+
+#workskin .ios .footer .send {
+    width: 82%;
+}
+
+#workskin .ios .footer .send .icon,
+#workskin .ios .footer .send .voice {
+    float: right;
+    border-radius: 1em;
+    padding: 0.3em 0.6em 0.2em 0.6em;
+    height: fit-content;
+}
+
+#workskin .ios .footer .send.text .icon {
+    margin-top: 0.2em;
+}
+
+#workskin .ios .footer .send.text .content {
+    display: inline-block;
+    width: 90%;
+}
+
+#workskin .ios .footer .send.empty .content {
+    color: rgb(191, 192, 193);
+}
+
+#workskin .ios.iphone .footer .send.empty .content:after {
+    content:"iMessage";
+}
+
+#workskin .ios.android .footer .send.empty .content:after {
+    content:"Text Message · SMS";
+}
+
+#workskin .ios .footer .send.empty .icon {
+    display: none;
+}
+
+#workskin .ios .footer .send.text .voice {
+    display: none;
+}
+
+#workskin .ios.iphone .footer .send.text .icon {
+    background-color: rgb(5, 139, 255);
+}
+
+#workskin .ios.android .footer .send.text .icon {
+    background-color: rgb(52, 199, 89);
+}
+
+/* End of iOS text skin */
