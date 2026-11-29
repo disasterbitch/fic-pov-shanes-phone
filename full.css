@@ -873,16 +873,26 @@
 }
 
 #workskin .ios .convo .message {
+#workskin .ios .convo .message,
+#workskin .ios .convo .emoji {
     max-width: 60%;
     width: fit-content;
-    padding: 1em;
     display: block;	
     position: relative;
 	border-radius: 1em;
     margin: 0.5em 0em;
 }
 
-#workskin .ios .convo .message.sent {
+#workskin .ios .convo .message {
+    padding: 1em;
+}
+
+#workskin .ios .convo .emoji {
+    font-size: 2em;
+    padding: 0.1em;
+}
+
+#workskin .ios .convo .sent {
     color: rgb(254, 255, 254);
     margin-left: auto;
 }
