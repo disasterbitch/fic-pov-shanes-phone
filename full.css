@@ -773,6 +773,7 @@
     overflow: scroll;
     line-height: 1;
     background-color: rgb(254, 255, 255);
+    color: black;
     padding: 1em;
 }
 
@@ -902,7 +903,7 @@
     color: rgb(0, 0, 0);
 }
 
-#workskin .ios .convo .message:after {
+#workskin .ios .convo .message::after {
 	content: '';
 	position: absolute;
 	bottom: 0;
@@ -914,12 +915,12 @@
 	margin-bottom: -0.437em;
 }
 
-#workskin .ios .convo .message.sent:after {
+#workskin .ios .convo .message.sent::after {
 	right: 1em;
 	border-right: 0;
 }
 
-#workskin .ios .convo .message.received:after {
+#workskin .ios .convo .message.received::after {
 	left: 1em;
 	border-left: 0;
 }
@@ -928,7 +929,7 @@
 	background: rgb(5, 139, 255);
 }
 
-#workskin .ios.iphone .convo .message.sent:after {
+#workskin .ios.iphone .convo .message.sent::after {
 	border-top-color: rgb(5, 139, 255);
 }
 
@@ -936,7 +937,7 @@
 	background: rgb(52, 199, 89);
 }
 
-#workskin .ios.android .convo .message.sent:after {
+#workskin .ios.android .convo .message.sent::after {
 	border-top-color: rgb(52, 199, 89);
 }
 
@@ -944,7 +945,7 @@
 	background: rgb(233, 233, 234);
 }
 
-#workskin .ios .convo .message.received:after {
+#workskin .ios .convo .message.received::after {
 	border-top-color: rgb(233, 233, 234);
 }
 
@@ -1004,23 +1005,16 @@
     width: 90%;
 }
 
-#workskin .ios .footer .send.empty .content {
+#workskin .ios .footer .send.empty .placeholder {
     color: rgb(191, 192, 193);
 }
 
-#workskin .ios.iphone .footer .send.empty .content:after {
-    content:"iMessage";
-}
-
-#workskin .ios.android .footer .send.empty .content:after {
-    content:"Text Message · SMS";
-}
-
-#workskin .ios .footer .send.empty .icon {
-    display: none;
-}
-
-#workskin .ios .footer .send.text .voice {
+#workskin .ios .footer .send.empty .icon,
+#workskin .ios .footer .send.text .voice,
+#workskin .ios .footer .send.empty .content,
+#workskin .ios .footer .send.text .placeholder,
+#workskin .ios.iphone .footer .send.empty .placeholder.sms,
+#workskin .ios.android .footer .send.empty .placeholder.imessage  {
     display: none;
 }
 
