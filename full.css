@@ -1038,8 +1038,6 @@
     color: rgb(3, 3, 3);
     font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, 'Apple Color Emoji', 'Segoe UI Emoji', 'Segoe UI Symbol', sans-serif;
     margin: auto;
-    max-height: 40em;
-    overflow: scroll;
     line-height: 1;
 }
 
@@ -1111,6 +1109,12 @@
   border-style: solid;
   border-color: white;
   border-width: 0.07em;
+}
+
+#workskin .reddit .main {
+    display: block;
+    max-height: 35em;
+    overflow: scroll;
 }
 
 #workskin .reddit .post {
