@@ -1040,6 +1040,7 @@
     margin: auto;
     max-height: 40em;
     overflow: scroll;
+    line-height: 1;
 }
 
 #workskin .reddit img {
