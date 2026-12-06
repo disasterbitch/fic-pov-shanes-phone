@@ -1029,3 +1029,179 @@
 }
 
 /* End of iOS text skin */
+
+/* Start of Reddit skin */
+
+#workskin .reddit {
+    width: 25em;
+    background-color: rgb(248, 248, 248);
+    color: rgb(3, 3, 3);
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, 'Apple Color Emoji', 'Segoe UI Emoji', 'Segoe UI Symbol', sans-serif;
+    margin: auto;
+    /*
+    max-height: 40em;
+    overflow: scroll;
+    */
+}
+
+#workskin .reddit img {
+    max-width: 100%;
+}
+
+#workskin .reddit div,
+#workskin .reddit p {
+  margin: 0em;
+  padding: 0em;
+  display: inline;
+}
+
+#workskin .reddit .appHeader {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 1.5em;
+}
+
+#workskin .reddit .appHeader img {
+  height: 1.3em;
+  width: auto;
+}
+
+#workskin .reddit .appHeader .right,
+#workskin .reddit .appHeader .left {
+  background-color:rgb(255, 255, 255);
+  border-color: rgb(242, 242, 242);
+  border-style: solid;
+  border-width: 0.1em;
+  padding: 0.7em 0.7em 0.5em 0.7em;
+  border-radius: 5em;
+}
+
+#workskin .reddit .appHeader .right .nf {
+  padding-left: 2em;
+}
+
+#workskin .reddit .appHeader .right p {
+  vertical-align: middle;
+}
+
+#workskin .reddit .appHeader .right .online {
+  margin-left: -2.55em;
+  padding-bottom: -2em;
+  margin-right: 2.1em;
+  vertical-align: bottom;
+}
+
+#workskin .reddit .appHeader .left .close img {
+  height: 1.5em;
+  width: auto;
+  padding-top: 0.4em;
+  padding-left: 0.5em;
+  padding-right: 0.5em;
+}
+
+#workskin .reddit .appHeader .right .userIcon img {
+  border-radius: 1em;
+  height: 2.2em;
+  width: auto;
+}
+
+#workskin .reddit .appHeader .right .online img {
+  height: 0.5em;
+  width: auto;
+  border-radius: 1em;
+  border-style: solid;
+  border-color: white;
+  border-width: 0.07em;
+}
+
+#workskin .reddit .post {
+    display: block;
+    margin: 0.5em;
+}
+
+#workskin .reddit .post .postHeader {
+    display: flex;
+    margin-bottom: 1em;
+}
+
+#workskin .reddit .post .postHeader .communityIcon img {
+    height: 2.2em;
+    margin-right: 0.5em;
+}
+
+#workskin .reddit .post .postHeader .comm2 {
+    font-size: 0.9em;
+    color: rgb(97, 102, 106);
+    width: 70%;
+}
+
+#workskin .reddit .post .postHeader .comm2 .communityName {
+    display: block;
+    font-weight: 550;
+}
+
+#workskin .reddit .post .postHeader .comm2 .user {
+    font-size: 0.95em;
+}
+
+#workskin .reddit .post .postHeader .comm2 .user .userName {
+    color: rgb(87, 119, 179);
+}
+
+#workskin .reddit .post .postHeader .join {
+    border-radius: 5em;
+    background-color: rgb(0, 0, 0);
+    color: rgb(254, 254, 254);
+    font-size: 0.8em;
+    font-weight: 550;
+    padding: 0.8em 1.3em 0.4em 1.3em;
+}
+
+#workskin .reddit .post .postTitle {
+    display: block;
+    font-weight: 600;
+    font-size: 1.2em;
+    margin-bottom: 0.5em;
+}
+
+#workskin .reddit .post .postText {
+    display: block;
+}
+
+#workskin .reddit .post .postFooter {
+    display: flex;
+    justify-content: space-between;
+    margin: 1em 0em;
+}
+
+#workskin .reddit .post .postFooter img {
+    height: 1em;
+    width: auto;
+}
+
+#workskin .reddit .post .postFooter .left .votes,
+#workskin .reddit .post .postFooter .left .commentCount,
+#workskin .reddit .post .postFooter .right .repost,
+#workskin .reddit .post .postFooter .right .share {
+    border-style: solid;
+    border-radius: 2em;
+    padding : 0.5em 0.8em 0.4em 0.8em;
+    font-size: 0.8em;
+    border-color: rgb(225, 225, 225);
+    border-width: 0.1em;
+}
+
+#workskin .reddit .post .postFooter .left .votes {
+    margin-right: 0.3em;
+}
+
+#workskin .reddit .post .postFooter .left .votes .separator {
+    border-style: solid;
+    border-color: rgb(225, 225, 225);
+    border-width: 0.01em;
+    margin-left: 0.2em;
+    margin-right: 0.5em;
+}
+
+
+/* End of Reddit skin */
