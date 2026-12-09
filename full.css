@@ -1038,7 +1038,7 @@
     color: rgb(3, 3, 3);
     font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, 'Apple Color Emoji', 'Segoe UI Emoji', 'Segoe UI Symbol', sans-serif;
     margin: auto;
-    line-height: 1;
+    line-height: 1.2;
 }
 
 #workskin .reddit img {
@@ -1082,7 +1082,7 @@
 }
 
 #workskin .reddit .appHeader .right .online {
-  margin-left: -2.55em;
+  margin-left: -2.3em;
   padding-bottom: -2em;
   margin-right: 2.1em;
   vertical-align: bottom;
@@ -1171,6 +1171,11 @@
     display: block;
 }
 
+#workskin .reddit .post .postText p {
+    display: block;
+    padding-bottom: 0.5em;
+}
+
 #workskin .reddit .post .postFooter {
     display: flex;
     justify-content: space-between;
@@ -1202,7 +1207,7 @@
     border-style: solid;
     border-color: rgb(225, 225, 225);
     border-width: 0.01em;
-    margin-left: 0.2em;
+    margin-left: 0.5em;
     margin-right: 0.5em;
 }
 
@@ -1217,6 +1222,11 @@
     margin: 0.5em 0em;
     background-color: rgb(254, 255, 255);
     padding-top: 1em;
+}
+
+#workskin .reddit .redditComments .redditComment p {
+    display: block;
+    padding-bottom: 0.5em;
 }
 
 #workskin .reddit .redditComments .redditComment .commentHeader {
@@ -1234,6 +1244,25 @@
 #workskin .reddit .redditComments .redditComment .commentHeader .user {
     font-size: 0.9em;
     margin-top: 0.5em;
+}
+
+#workskin .reddit .redditComments .redditComment .commentHeader .user.op .userName{
+    color: rgb(17, 91, 202)
+}
+
+#workskin .reddit .redditComments .redditComment .commentHeader .user .opIcon {
+    color: rgb(17, 91, 202);
+    background-color: rgb(238, 239, 251);
+    display: inline-block;
+    margin-left: 0.5em;
+    padding: 0.2em 0.5em;
+    border-radius: 1em;
+    font-size: 0.9em;
+}
+
+#workskin .reddit .redditComments .redditComment .commentHeader .user .opIcon img {
+    height: 0.9em;
+    width: auto;
 }
 
 #workskin .reddit .redditComments .redditComment .commentHeader .user .userName {
@@ -1254,7 +1283,7 @@
     justify-content: right;
     color: rgb(92, 108, 116);
     font-size: 0.8em;
-    padding: 1em;
+    padding: 1em 1em 0.2em 1em;
 }
 
 #workskin .reddit .redditComments .redditComment .commentFooter img {
