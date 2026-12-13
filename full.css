@@ -996,6 +996,7 @@
     border-radius: 1em;
     padding: 0.3em 0.6em 0.2em 0.6em;
     height: fit-content;
+    width: auto;
 }
 
 #workskin .ios .footer .send.text .icon {
@@ -1429,10 +1430,13 @@
 
 #workskin .notesApp .noteContent .noteText p {
     display: block;
+    padding: 0.3em 0em;
 }
 
 #workskin .notesApp .noteContent .noteText li {
-    list-style: '- ';
+    list-style: none;
+    padding: 0.3em 0em;
+    margin-left: -1em;
 }
 
 /* End of Notes App skin */
