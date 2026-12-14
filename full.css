@@ -698,6 +698,7 @@
     color: rgba(30, 30, 30, 0.5);
     font-size: 0.8em;
     margin-bottom: 1em;
+    text-align: center;
 }
 
 #workskin .santa .main .message .text {
@@ -877,7 +878,8 @@
 }
 
 #workskin .ios .convo .message,
-#workskin .ios .convo .emoji {
+#workskin .ios .convo .emoji,
+#workskin .ios .convo .picture img {
     max-width: 60%;
     width: fit-content;
     display: block;	
