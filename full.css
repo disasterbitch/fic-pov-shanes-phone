@@ -902,6 +902,10 @@
     margin-left: auto;
 }
 
+#workskin .ios .convo .picture.sent img {
+    margin-left: auto;
+}
+
 #workskin .ios .convo .message.received {
     color: rgb(0, 0, 0);
 }
