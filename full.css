@@ -1439,6 +1439,11 @@
     padding: 0.3em 0em;
 }
 
+#workskin .notesApp .noteContent .noteText p img.list {
+    vertical-align: middle;
+    margin-right: 0.2em;
+}
+
 #workskin .notesApp .noteContent .noteText li {
     list-style: none;
     padding: 0.3em 0em;
