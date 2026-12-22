@@ -892,6 +892,10 @@
     padding: 1em;
 }
 
+#workskin .ios .convo .message p {
+    display: block;
+}
+
 #workskin .ios .convo .emoji {
     font-size: 2em;
     padding: 0.1em;
