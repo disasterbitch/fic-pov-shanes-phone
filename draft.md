@@ -36,7 +36,7 @@ how do i make him admit it
 Shane:
 Delete it.
 Ilya:
-what
+delete what
 Shane:
 Your Reddit post.
 Ilya:
